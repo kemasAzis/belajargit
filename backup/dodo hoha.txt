@@ -1,0 +1,13 @@
+belajar git dan GitHub
+
+1. sintak2 pada GitHub
+	$ git config --global user.email "nycekaziz@gmail.com"
+	$ git init
+	$ git add .
+	$ git remote add origin https://github.com/kemasAzis/latihan5c.git
+	$ git commit -m "first commit"
+	$ git push -u origin master
+	$ git commit -m "update data 2"
+	$ git push
+	$ git pull
+
